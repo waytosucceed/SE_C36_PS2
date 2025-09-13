@@ -1,0 +1,232 @@
+{
+  "heading": "Transformations-II",
+  "topics": [
+    {
+      "heading": "Transformations-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Find the coordinates of P after the rotation of 90 degrees anticlockwise.<br><img width='40%' src='./assests/images/question/11.png'>",
+          "options": [
+            { "text": "(2,4)" },
+            { "text": "(2,-4)" },
+            { "text": "(4,2)" },
+            { "text": "(-2,-4)" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "Find the coordinates of P after the rotation of 180 degrees counterclockwise.<br><img width='40%' src='./assests/images/question/12.png'>",
+          "options": [
+            { "text": "(4,4)" },
+            { "text": "(2,-4)" },
+            { "text": "(4,2)" },
+            { "text": "(4,-4)" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 3,
+          "question": "Find the coordinates of Q after the rotation of 180 degrees clockwise.<br><img width='40%' src='./assests/images/question/13.png'>",
+          "options": [
+            { "text": "(-4,4)" },
+            { "text": "(4,-4)" },
+            { "text": "(2,-4)" },
+            { "text": "(0,-4)" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 4,
+          "question": "Which of the following shows the 90 degrees rotation counterclockwise of the given square about the origin?<br><img width='40%' src='./assests/images/question/14.png'>",
+          "options": [
+            { "image": "./assests/images/option/13.png" },
+            { "image": "./assests/images/option/14.png" },
+            { "image": "./assests/images/option/15.png" },
+            { "image": "./assests/images/option/16.png" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 5,
+          "question": "Dilate the given shape with a scale factor of ½.<br><img width='40%' src='./assests/images/question/15.png'>",
+          "options": [
+            { "image": "./assests/images/option/17.png" },
+            { "image": "./assests/images/option/18.png" },
+            { "image": "./assests/images/option/19.png" },
+            { "image": "./assests/images/option/20.png" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 6,
+          "question": "Write the transformations from P to Q shown in the given figure.<br><img width='40%' src='./assests/images/question/16.png'>",
+          "options": [
+            { "text": "Translation, then rotation" },
+            { "text": "Rotation, then reflection" },
+            { "text": "Dilation, then reflection" },
+            { "text": "Translation, then dilation" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 7,
+          "question": "Describe the transformation shown.<br><img width='40%' src='./assests/images/question/17.png'>",
+          "options": [
+            { "text": "90 degrees rotation clockwise" },
+            { "text": "90 degrees rotation counterclockwise" },
+            { "text": "Reflection" },
+            { "text": "Dilation" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "Rotate the given shape 180 degrees around the origin.<br><img width='40%' src='./assests/images/question/18.png'>",
+          "options": [
+            { "image": "./assests/images/option/21.png" },
+            { "image": "./assests/images/option/22.png" },
+            { "image": "./assests/images/option/23.png" },
+            { "image": "./assests/images/option/24.png" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "Rotate the point (5,-2) 180 degrees anticlockwise around the origin (0,0).",
+          "options": [
+            { "text": "(-5,2)" },
+            { "text": "(-5,-2)" },
+            { "text": "(-3,-2)" },
+            { "text": "(-3,5)" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Write the coordinates of point A after a rotation of 180 degrees.<br><img width='40%' src='./assests/images/question/19.png'>",
+          "options": [
+            { "text": "(1,4)" },
+            { "text": "(2,4)" },
+            { "text": "(-1,-4)" },
+            { "text": "(-4,-1)" }
+          ],
+          "answer": 3
+        },
+        {
+    "questionNo": 11,
+    "question": "Rotate the point (-6, 2) 90 degrees clockwise around the origin (0,0).",
+    "options": [
+      { "text": "(2, 6)" },
+      { "text": "(-2, -6)" },
+      { "text": "(6, 2)" },
+      { "text": "(-6, -2)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Rotate the triangle 90 degrees anticlockwise around the origin.<br><img width='40%' src='./assests/images/question/1.png'>",
+    "options": [
+      { "image": "./assests/images/option/25.png" },
+            { "image": "./assests/images/option/26.png" },
+            { "image": "./assests/images/option/27.png" },
+            { "image": "./assests/images/option/28.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Rotate the point (3, 4) 90 degrees anticlockwise around the origin (0,0).",
+    "options": [
+      { "text": "(4, 3)" },
+      { "text": "(-4, 3)" },
+      { "text": "(-3, -4)" },
+      { "text": "(3, -4)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Rotate the figure 90 degrees clockwise about the point O.<br><img width='40%' src='./assests/images/question/2.png'>",
+    "options": [
+      { "image": "./assests/images/option/29.png" },
+            { "image": "./assests/images/option/30.png" },
+            { "image": "./assests/images/option/31.png" },
+            { "image": "./assests/images/option/32.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Rotate the point (-7, -3) 180 degrees anticlockwise around the origin (0,0).",
+    "options": [
+      { "text": "(7, 3)" },
+      { "text": "(-3, -7)" },
+      { "text": "(-7, 3)" },
+      { "text": "(3, 7)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Rotate the figure 180 degrees clockwise about the point (-2,0).<br><img width='40%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "image": "./assests/images/option/33.png" },
+            { "image": "./assests/images/option/34.png" },
+            { "image": "./assests/images/option/35.png" },
+            { "image": "./assests/images/option/36.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Rotate the point (0, 5) 90 degrees clockwise around the origin (0,0).",
+    "options": [
+      { "text": "(-5, 0)" },
+      { "text": "(5, 0)" },
+      { "text": "(0, -5)" },
+      { "text": "(-5, -5)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Rotate the shape 90 degrees clockwise about the origin.<br><img width='40%' src='./assests/images/question/4.png'>",
+    "options": [
+      { "image": "./assests/images/option/37.png" },
+            { "image": "./assests/images/option/38.png" },
+            { "image": "./assests/images/option/39.png" },
+            { "image": "./assests/images/option/40.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Rotate the point (8, 0) 90 degrees anticlockwise around the origin (0,0).",
+    "options": [
+      { "text": "(0, -8)" },
+      { "text": "(-8, 0)" },
+      { "text": "(0, 8)" },
+      { "text": "(8, 8)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which of the following best describes the transformation from A to B?<br><img width='40%' src='./assests/images/question/5.png'>",
+    "options": [
+      { "text": "Translations" },
+      { "text": "Reflections" },
+      { "text": "Rotations" },
+      { "text": "Both translation and rotation" }
+    ],
+    "answer": 3
+  }
+      ]
+      
+       
+    }
+  ]
+}
